@@ -44,8 +44,8 @@ const Tarefas = () => {
   
     return (
     <>
-            <div className="max-w-md mx-auto mt-10 p-6 bg-amber-100 rounded-4xl shadow-xl border border-gray-200">
-                <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">Minha Lista de Tarefas</h2>
+            <div className="max-w-md mx-auto mt-10 p-6 bg-cyan-900 rounded-4xl shadow-xl border border-gray-200">
+                <h2 className="text-2xl font-bold text-gray-300 mb-6 text-center">Minha Lista de Tarefas</h2>
 
                 <form onSubmit={AdicionarTarefa} className="flex gap-2 mb-6">
                     <input
@@ -53,23 +53,23 @@ const Tarefas = () => {
                         value={campo}
                         onChange={(e) => setCampo(e.target.value)}
                         placeholder="Digite uma nova tarefa..."
-                        className="flex-1 px-4 border border-gray-500 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-transparent text-gray-950"
+                        className="flex-1 px-4 border border-gray-500 rounded-lg focus:outline-none focus:ring-2 focus:ring-gray-500 focus:border-transparent text-gray-950 font-medium"
                     />
-                    <button type="submit" className="bg-amber-500 hover:bg-amber-600 fony-medium px-5 py-2 rounded-2xl transition-colors cursor-pointer">
+                    <button type="submit" className="bg-gray-400 hover:bg-gray-300 font-medium px-5 py-2 rounded-2xl transition-colors cursor-pointer">
                         Adicionar
                     </button>
                 </form>
 
                 <ul className="space-y-3">
                     {tarefas.map((tarefa) => (
-                        <li key={tarefa.id} className="flex items-center justify-around p-3 bg-amber-500 border border-amber-800 rounded-2xl shadow-xl hover:bg-amber-400 transition-colors ">
+                        <li key={tarefa.id} className="flex items-center justify-around p-3 bg-gray-400 border border-blue-950 rounded-2xl shadow-xl hover:bg-gray-300 transition-colors font-medium ">
                             <span className="text-shadow-amber-800 mr-2">{tarefa.text}</span>
                             {/* arrow function (função seta) que encapsula a execução de outra função. 
             Ela garante que removerTarefa só seja executada quando o evento acontecer (como um clique de botão), 
             e não assim que a página carregar.
             */}
                             <button onClick={() => RemoverTarefa(tarefa.id)}
-                                className="bg-red-500 hover:bg-red-600 fony-medium px-3 py-1 rounded-2xl transition-colors cursor-pointer"
+                                className="bg-cyan-800 hover:bg-cyan-600 font-medium px-3 py-1 rounded-2xl transition-colors cursor-pointer"
                             >
                                 Excluir
                             </button>
