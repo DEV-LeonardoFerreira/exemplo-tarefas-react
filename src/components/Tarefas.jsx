@@ -77,7 +77,7 @@ const Tarefas = () => {
                     ))}
                 </ul>
 
-                {tarefas.length === 0 && <p className="text-center text-amber-700 italic mt-4">Nenhuma tarefa salva.</p>}
+                {tarefas.length === 0 && <p className="text-center text-gray-200 italic mt-4">Nenhuma tarefa salva.</p>}
             </div>
     </>
   )
